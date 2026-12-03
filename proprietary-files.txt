@@ -314,7 +314,7 @@ vendor/firmware/ipa_uc.elf
 vendor/firmware/ipa_uc.mdt
 
 # NFC
-vendor/lib/libpn553_fw.so:vendor/lib64/libpn553_fw.so
+vendor/lib/libpn553_fw.so:vendor/lib64/libpn557_fw.so
 
 # Sensors
 vendor/bin/hw/vendor.qti.hardware.sensorscalibrate@1.0-service
