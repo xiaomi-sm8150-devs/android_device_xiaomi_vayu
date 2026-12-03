@@ -36,6 +36,12 @@ PRODUCT_PACKAGES += \
 # Init
 $(call soong_config_set,xiaomi_msmnile,variant_lib,//$(LOCAL_PATH):libvariant_xiaomi_vayu)
 
+# NFC configs
+PRODUCT_PACKAGES += \
+    libnfc-nci.conf \
+    libnfc-nxp_RF.conf \
+    libnfc-nxp.conf
+
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureOverlayDevice \

@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "libnfc-nci.conf",
+    src: "libnfc-nci.conf",
+    filename_from_src: true,
+    vendor: true,
+}
+
+prebuilt_root {
+    name: "libnfc-nxp_RF.conf",
+    src: "libnfc-nxp_RF.conf",
+    filename_from_src: true,
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "libnfc-nxp.conf",
+    src: "libnfc-nxp.conf",
+    filename_from_src: true,
+    vendor: true,
+}
